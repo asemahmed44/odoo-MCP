@@ -25,7 +25,7 @@ The system utilizes a multi-tenant, containerized architecture that scales horiz
                                         ▼ (Port 8000)                         ▼ (Port 8002)
                             ┌───────────────────────┐             ┌───────────────────────┐
                             │  Instance 1: Core MCP │             │ Instance 2: UAE Branch│
-                            │   (odoo-mcp-app)      │             │  (alrebat-mcp-app)   │
+                            │   (odoo-mcp-app)      │             │  (2-mcp-app)   │
                             └───────────────────────┘             └───────────────────────┘
                                         │                                     │
                                         ▼ (XML-RPC)                           ▼ (XML-RPC)
